@@ -11,7 +11,7 @@ while True:
     elif ch==2:
         value=int(input("enter to append"))
         S.add(value)
-        print("set",S)6
+        print("set",S)
 
     elif ch==3:
             S.clear()
